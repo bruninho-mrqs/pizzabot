@@ -54,7 +54,7 @@ function badgeClasse(status) {
 }
 
 async function atualizarStatus(id, novoStatus) {
-    const response = await fetch('/admin/pedidos/${id}/status', {
+    const response = await fetch(`/admin/pedidos/${id}/status`, {
 		method: "POST",
 		headers: { "Content-Type": "application/json" },
 		body: JSON.stringify({ status: novoStatus })
